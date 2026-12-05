@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f1f1ee">
+    <meta name="description" content="KAIRO makes considered performance footwear for every kind of forward motion.">
+    <title>KAIRO / SPORT — Move with intent</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div class="announcement-bar">Complimentary delivery over ₹5,000 <span aria-hidden="true">·</span> 30-day returns</div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="KAIRO Sport home">KAIRO<span class="brand-mark">/</span><small>SPORT</small></a>
+      <nav class="main-nav" aria-label="Shop navigation">
+        <a href="#shop" data-category-link="all">New arrivals</a>
+        <a href="#shop" data-category-link="running">Run</a>
+        <a href="#shop" data-category-link="training">Train</a>
+        <a href="#shop" data-category-link="lifestyle">Everyday</a>
+      </nav>
+      <button class="bag-trigger" id="bag-trigger" type="button" aria-label="Open bag, 0 items">
+        Bag <span id="bag-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="campaign page-home" aria-labelledby="campaign-title">
+        <div class="campaign-copy">
+          <p class="campaign-label"><span></span> KAIRO PERFORMANCE — 001</p>
+          <h1 id="campaign-title">Find your<br><em>forward.</em></h1>
+          <p class="campaign-description">Made for the miles, the moments, and everything in between. Meet the next generation of everyday movement.</p>
+          <a class="campaign-link" href="#shop">Shop new arrivals <span aria-hidden="true">↘</span></a>
+        </div>
+        <figure class="campaign-visual">
+          <img class="campaign-image" src="assets/city-runner.jpg" alt="Runner moving along a city waterfront path." width="1024" height="683" fetchpriority="high">
+          <span class="campaign-shape" aria-hidden="true"></span>
+          <span class="campaign-vertical">ENGINEERED IN MOTION · 001</span>
+          <span class="campaign-index">K—01 <i> / </i> 26</span>
+          <span class="campaign-note">The everyday<br>distance shoe.</span>
+        </figure>
+        <div class="campaign-footer"><span>Designed for movement</span><span class="campaign-rule"></span><span>01 / 03</span></div>
+      </section>
+
+      <section class="product-detail-page page-wrap" id="product-detail" aria-live="polite" hidden></section>
+
+      <section class="shop-section page-wrap page-home" id="shop" aria-labelledby="shop-title">
+        <div class="shop-heading">
+          <div>
+            <p class="section-kicker">The first collection</p>
+            <h2 id="shop-title">Made to move.</h2>
+          </div>
+          <p class="shop-intro">Considered essentials, built to go<br>wherever you’re headed.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter products by activity">
+            <button class="filter-button is-active" type="button" data-category="all" aria-pressed="true">All <span>06</span></button>
+            <button class="filter-button" type="button" data-category="running" aria-pressed="false">Running</button>
+            <button class="filter-button" type="button" data-category="training" aria-pressed="false">Training</button>
+            <button class="filter-button" type="button" data-category="lifestyle" aria-pressed="false">Everyday</button>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite">06 styles</p>
+        </div>
+        <p class="photo-note">Editorial footwear photography is illustrative and may not match each concept model exactly.</p>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="movement-banner page-home" aria-label="Kairo design principles">
+        <div class="movement-copy">
+          <p class="section-kicker">Made for the in-between</p>
+          <h2>Performance<br>without the noise.</h2>
+          <p>Every line has a reason. Every detail earns its place. Built to feel good from first light to last mile.</p>
+          <a href="#shop">Find your pair <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="movement-art" aria-hidden="true">
+          <span class="movement-ring ring-one"></span>
+          <span class="movement-ring ring-two"></span>
+          <span class="movement-ring ring-three"></span>
+          <span class="movement-star">✳</span>
+          <span class="movement-word">MOVE<br>YOUR<br>WAY</span>
+          <span class="movement-number">K / 26</span>
+        </div>
+      </section>
+
+      <section class="service-strip page-wrap page-home" aria-label="Shopping benefits">
+        <div><span class="service-icon" aria-hidden="true">↗</span><p><strong>Free delivery</strong><br>On orders over ₹5,000</p></div>
+        <div><span class="service-icon" aria-hidden="true">↺</span><p><strong>30-day returns</strong><br>Find the right fit, risk-free</p></div>
+        <div><span class="service-icon" aria-hidden="true">✳</span><p><strong>Made with purpose</strong><br>Better materials, considered design</p></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top">KAIRO<span>/</span></a>
+      <p>Move with intent.<br><span>© 2026 KAIRO Sport — Concept storefront</span></p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </footer>
+
+    <dialog class="bag-dialog" id="bag-dialog" aria-labelledby="bag-title">
+      <div class="bag-panel">
+        <div class="bag-header">
+          <div><p class="section-kicker">Your selection</p><h2 id="bag-title">Your bag <span id="bag-heading-count">(0)</span></h2></div>
+          <button class="bag-close" id="bag-close" type="button" aria-label="Close bag">×</button>
+        </div>
+        <div class="bag-empty" id="bag-empty">
+          <span class="bag-empty-mark" aria-hidden="true">K/</span>
+          <p>Your bag is taking a breather.</p>
+          <button class="continue-shopping" id="continue-shopping" type="button">Continue exploring <span aria-hidden="true">↗</span></button>
+        </div>
+        <ul class="bag-items" id="bag-items" aria-label="Items in your bag"></ul>
+        <div class="bag-summary" id="bag-summary" hidden>
+          <div class="subtotal-row"><span>Subtotal</span><strong id="bag-subtotal">₹0</strong></div>
+          <p>Delivery and taxes calculated at checkout.</p>
+          <button class="checkout-button" id="checkout-button" type="button">Continue to checkout <span aria-hidden="true">↗</span></button>
+          <p class="demo-note" id="checkout-note" role="status">Demo storefront · checkout isn’t connected.</p>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
